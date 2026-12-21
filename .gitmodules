@@ -4,7 +4,7 @@
 	branch = dev-ihp-sg13cmos5l
 [submodule "tt"]
 	path = tt
-	url = https://github.com/TinyTapeout/tt-support-tools
+	url = https://github.com/htfab/tt-support-tools
 	branch = main
 [submodule "IHP-Open-PDK"]
 	path = IHP-Open-PDK
